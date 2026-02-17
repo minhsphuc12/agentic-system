@@ -3,6 +3,11 @@
 .env.local
 *.local
 
+# Workspace identity (local only)
+AGENTS.md
+IDENTITY.md
+USER.md
+
 # OpenClaw local overrides (if any)
 openclaw.local.json
 
