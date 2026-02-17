@@ -1,0 +1,10 @@
+# Local env and secrets
+.env
+.env.local
+*.local
+
+# OpenClaw local overrides (if any)
+openclaw.local.json
+
+# OS
+.DS_Store

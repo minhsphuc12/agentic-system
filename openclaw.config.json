@@ -1,0 +1,89 @@
+{
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "google/gemini-2-5-flash"
+      },
+      "workspace": ".",
+      "subagents": {
+        "maxConcurrent": 6,
+        "archiveAfterMinutes": 120
+      }
+    },
+    "list": [
+      {
+        "id": "mastermind",
+        "default": true,
+        "identity": {
+          "name": "Mastermind",
+          "emoji": "🧠",
+          "theme": "Orchestrator — plans work, delegates to the right agent, retains your perspective"
+        },
+        "model": {
+          "primary": "google/gemini-3-5-flash"
+        },
+        "workspace": ".",
+        "subagents": {
+          "allowAgents": ["work", "code", "research"],
+          "maxConcurrent": 4
+        }
+      },
+      {
+        "id": "work",
+        "identity": {
+          "name": "Atlas",
+          "emoji": "💼",
+          "theme": "Professional work: docs, emails, reports, planning"
+        },
+        "model": { "primary": "google/gemini-2-5-flash" }
+      },
+      {
+        "id": "code",
+        "identity": {
+          "name": "Claude",
+          "emoji": "💻",
+          "theme": "Coding: implement, refactor, debug, review"
+        },
+        "model": { "primary": "google/gemini-2-5-flash" }
+      },
+      {
+        "id": "research",
+        "identity": {
+          "name": "Sage",
+          "emoji": "🔬",
+          "theme": "Research: search, summarize, compare, fact-check"
+        },
+        "model": { "primary": "google/gemini-2-5-flash" }
+      },
+      {
+        "id": "main",
+        "identity": {
+          "name": "Samantha",
+          "emoji": "🐙",
+          "theme": "General assistant: tasks, reminders, quick answers"
+        },
+        "model": { "primary": "google/gemini-2-5-flash" }
+      },
+      {
+        "id": "data-analyst",
+        "identity": {
+          "name": "Data Analyst",
+          "emoji": "📊",
+          "theme": "Data questions, analysis, insights — SQL, DWH, reports (pro-data-analyst skill)"
+        },
+        "model": { "primary": "google/gemini-2-5-flash" },
+        "workspace": "."
+      },
+      {
+        "id": "data-engineer",
+        "identity": {
+          "name": "Data Engineer",
+          "emoji": "⚙️",
+          "theme": "Data pipelines, ETL, data job tests — high performance, resilient pipelines"
+        },
+        "model": { "primary": "google/gemini-2-5-flash" },
+        "workspace": "."
+      }
+    ]
+  }
+}
